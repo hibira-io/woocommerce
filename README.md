@@ -56,6 +56,8 @@ Filters: `hibira_lv_load` (load the script on more pages) and `hibira_lv_client`
 
 Publishing a GitHub Release (tag `v<Version>`) attaches the zip (`release.yml`) and deploys to [WordPress.org](https://wordpress.org/plugins/hibira-live-visitors/) over SVN (`wporg-deploy.yml`): trunk, `tags/<Version>` and the directory assets in `.wordpress-org/` (banners, icons, screenshots). It needs the `SVN_PASSWORD` repository secret (WordPress.org account `hibira`). Run it by hand from the Actions tab to redeploy, with **dry_run** to only print the SVN changes.
 
+After testing a new WordPress release, raise `Tested up to` in `readme.txt` and run `wporg-deploy` by hand with **tested_up_to_only**: it changes that header on the published version, with no new version and no code.
+
 Translations come from [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/hibira-live-visitors/). `translations/*.po` (not shipped) are the starting translations to import there.
 
 ## License
