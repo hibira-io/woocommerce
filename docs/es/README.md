@@ -26,7 +26,7 @@ Funciona con temas clásicos y de bloques, con HPOS y con los bloques de carrito
 
 ## Paso 1: crea una app en Hibira
 
-Entra en tu panel de Hibira, abre **Apps** y pulsa **Create app**. Ponle el nombre de tu tienda y escribe la dirección de tu web (por ejemplo `https://mitienda.es`). Solo los navegadores que vienen de esa dirección podrán conectarse.
+Entra en tu panel de Hibira y pulsa **Create app** en el menú de la izquierda. Ponle el nombre de tu tienda y escribe la dirección de tu web (por ejemplo `https://mitienda.es`). Solo los navegadores que vienen de esa dirección podrán conectarse.
 
 ![Diálogo «Create app» con el nombre de la tienda y su dirección](01-crear-app.png)
 
@@ -36,7 +36,7 @@ Al crearla verás sus credenciales. Copia el **App ID**, la **Key** y el **Secre
 
 ## Paso 2: activa el recuento de visitantes
 
-En la pestaña **Settings** de la app, marca **Send subscriber counts** y pulsa **Save**. Es lo que permite contar cuántas pestañas tienen abierto cada producto. Comprueba también que la dirección de tu tienda aparece en **Allowed origins**.
+Con tu app elegida en el menú de la izquierda, abre **App settings**, marca **Send subscriber counts** y pulsa **Save**. Es lo que permite contar cuántas pestañas tienen abierto cada producto. Comprueba también que la dirección de tu tienda aparece en **Allowed origins**.
 
 ![Ajustes de la app con «Send subscriber counts» activado y la dirección de la tienda en Allowed origins](03-ajustes-app.png)
 
@@ -66,7 +66,7 @@ Pulsa **Enviar un evento de prueba**. WordPress confirma el envío:
 
 ![Aviso «Evento de prueba enviado» en los ajustes del plugin](06-evento-prueba.png)
 
-Y el evento aparece al instante en la pestaña **Debug console** de tu app en Hibira:
+Y el evento aparece al instante en Hibira, en **Debug console** (en el menú de la izquierda):
 
 ![Debug console de Hibira mostrando el evento «Hello from WooCommerce»](07-debug.png)
 
