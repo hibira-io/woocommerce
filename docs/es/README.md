@@ -4,9 +4,9 @@ Muestra en tu tienda WooCommerce cuántas personas están viendo cada producto, 
 
 La configuración lleva unos cinco minutos y el plan Free de Hibira (100 conexiones simultáneas) es suficiente para empezar.
 
-[![Vídeo del tutorial: crear la app, conectar WooCommerce y ver el resultado en la página de producto](tutorial-poster.png)](https://youtu.be/f0EZsp9VQ8A)
+[![Vídeo del tutorial: crear la app, conectar WooCommerce y ver el resultado en la página de producto](tutorial-poster.png)](tutorial.mp4)
 
-▶️ [Ver el vídeo en YouTube (57 s, con subtítulos en español)](https://youtu.be/f0EZsp9VQ8A) · [Descargar MP4](tutorial.mp4) · [Subtítulos .srt](tutorial.es.srt)
+▶️ [Ver el vídeo (67 s, con subtítulos en español)](tutorial.mp4) · [Subtítulos .srt](tutorial.es.srt)
 
 ## Lo que verán tus clientes
 
@@ -36,7 +36,7 @@ Al crearla verás sus credenciales. Copia el **App ID**, la **Key** y el **Secre
 
 ## Paso 2: activa el recuento de visitantes
 
-Con tu app elegida en el menú de la izquierda, abre **App settings**, marca **Send subscriber counts** y pulsa **Save**. Es lo que permite contar cuántas pestañas tienen abierto cada producto. Comprueba también que la dirección de tu tienda aparece en **Allowed origins**.
+Con tu app elegida en el menú de la izquierda, abre **App settings**, marca **Send subscriber counts**; se guarda al momento. Es lo que permite contar cuántas pestañas tienen abierto cada producto. Comprueba también que la dirección de tu tienda aparece en **Allowed origins**.
 
 ![Ajustes de la app con «Send subscriber counts» activado y la dirección de la tienda en Allowed origins](03-ajustes-app.png)
 
