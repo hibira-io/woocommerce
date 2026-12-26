@@ -6,7 +6,7 @@ La configuración lleva unos cinco minutos y el plan Free de Hibira (100 conexio
 
 [![Vídeo del tutorial: crear la app, conectar WooCommerce y ver el resultado en la página de producto](tutorial-poster.png)](tutorial.mp4)
 
-▶️ [Ver el vídeo (67 s, con subtítulos en español)](tutorial.mp4) · [Subtítulos .srt](tutorial.es.srt)
+▶️ [Ver el vídeo (72 s, con voz y subtítulos en español)](tutorial.mp4) · [Subtítulos .srt](tutorial.es.srt)
 
 ## Lo que verán tus clientes
 

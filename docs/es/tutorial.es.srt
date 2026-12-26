@@ -1,39 +1,95 @@
 1
-00:00:00,300 --> 00:00:11,476
-1. Crea una app gratuita en hibira.io con la dirección de tu tienda
+00:00:00,200 --> 00:00:02,925
+¿Cuánta gente está mirando este producto ahora mismo?
 
 2
-00:00:11,476 --> 00:00:18,459
-2. Copia el App ID, la Key y el Secret
+00:00:03,175 --> 00:00:06,310
+Tu tienda WooCommerce puede decirlo, con números reales.
 
 3
-00:00:18,459 --> 00:00:24,664
-3. En App settings, activa «Send subscriber counts»: se guarda al momento
+00:00:06,560 --> 00:00:08,417
+Vamos a montarlo paso a paso.
 
 4
-00:00:24,664 --> 00:00:29,927
-4. En WordPress, instala y activa el plugin Hibira Live Visitors
+00:00:08,417 --> 00:00:12,017
+Primero, entra en hibira.io y crea una aplicación gratuita
 
 5
-00:00:29,927 --> 00:00:38,312
-5. WooCommerce › Ajustes › Visitantes en vivo: pega las claves y guarda
+00:00:12,017 --> 00:00:13,667
+con la dirección de tu tienda.
 
 6
-00:00:38,312 --> 00:00:42,123
-6. Envía un evento de prueba para comprobar la conexión
+00:00:15,741 --> 00:00:17,879
+Aquí tienes los tres datos de tu aplicación:
 
 7
-00:00:42,123 --> 00:00:45,124
-Así lo ve un comprador en la página del producto
+00:00:17,879 --> 00:00:20,109
+el ID, la clave y el secreto.
 
 8
-00:00:45,124 --> 00:00:55,307
-Cada pestaña abierta suma: el contador es real, no inventado
+00:00:20,109 --> 00:00:22,864
+Cópialos, que los vas a necesitar enseguida.
 
 9
-00:00:55,307 --> 00:01:00,736
-Llega un pedido pagado: aviso «Alguien acaba de comprar» y el stock baja
+00:00:23,364 --> 00:00:27,201
+En los ajustes de la aplicación, activa el recuento de suscriptores.
 
 10
-00:01:00,736 --> 00:01:06,850
-Se agota la última unidad: «Sin existencias» al instante, sin recargar
+00:00:27,201 --> 00:00:28,596
+Se guarda al momento.
+
+11
+00:00:29,096 --> 00:00:33,049
+Ahora, en WordPress, instala y activa el plugin Hibira Live Visitors.
+
+12
+00:00:33,549 --> 00:00:35,249
+Entra en los ajustes de WooCommerce
+
+13
+00:00:35,249 --> 00:00:37,541
+y abre la pestaña Visitantes en vivo.
+
+14
+00:00:37,541 --> 00:00:39,919
+Pega los tres datos y guarda los cambios.
+
+15
+00:00:40,419 --> 00:00:43,921
+Envía un evento de prueba para comprobar que todo está conectado.
+
+16
+00:00:44,421 --> 00:00:47,301
+Y esto es lo que ve quien entra en la página del producto.
+
+17
+00:00:47,801 --> 00:00:50,919
+Cuantas más personas la abren, más sube el contador.
+
+18
+00:00:50,919 --> 00:00:53,811
+Es un número real: aquí no hay nada inventado.
+
+19
+00:00:55,947 --> 00:00:57,510
+Cuando llega un pedido pagado,
+
+20
+00:00:57,510 --> 00:00:59,922
+sale el aviso de que alguien acaba de comprar,
+
+21
+00:00:59,922 --> 00:01:01,522
+y el stock baja solo.
+
+22
+00:01:02,022 --> 00:01:03,635
+Y si se vende la última unidad,
+
+23
+00:01:03,635 --> 00:01:06,590
+la página lo dice al instante, sin recargar.
+
+24
+00:01:07,090 --> 00:01:10,990
+Pruébalo gratis: busca Hibira Live Visitors en los plugins de WordPress.
