@@ -30,9 +30,9 @@ Entra en tu panel de Hibira y pulsa **Create app** en el menú de la izquierda. 
 
 ![Diálogo «Create app» con el nombre de la tienda y su dirección](01-crear-app.png)
 
-Al crearla verás sus credenciales. Copia el **App ID**, la **Key** y el **Secret**: el Secret solo se muestra esta vez.
+Al crearla verás sus credenciales. Copia el **App ID**, la **Public key** y el **Server secret**: el Server secret solo se muestra esta vez.
 
-![Credenciales de la app: App ID, Key, Secret y Host ws.hibira.io](02-credenciales.png)
+![Credenciales de la app: App ID, Public key, Server secret y Host ws.hibira.io](02-credenciales.png)
 
 ## Paso 2: activa el recuento de visitantes
 
@@ -48,7 +48,7 @@ En WordPress ve a **Plugins › Añadir plugin**, busca «Hibira Live Visitors»
 
 ## Paso 4: pega las credenciales
 
-Abre **WooCommerce › Ajustes › Visitantes en vivo**, pega el App ID, la Key y el Secret y pulsa **Guardar cambios**. Deja el Host en `ws.hibira.io`. En la misma página eliges qué ven los compradores: el contador de visitantes y desde cuántas personas aparece, el recuento de toda la tienda, los avisos de compra y su posición, y el stock en vivo.
+Abre **WooCommerce › Ajustes › Visitantes en vivo**, pega el App ID, la Public key en **Key** y el Server secret en **Secret**, y pulsa **Guardar cambios**. Deja el Host en `ws.hibira.io`. En la misma página eliges qué ven los compradores: el contador de visitantes y desde cuántas personas aparece, el recuento de toda la tienda, los avisos de compra y su posición, y el stock en vivo.
 
 ![WooCommerce › Ajustes › Visitantes en vivo con las credenciales y las opciones](05-ajustes-plugin.png)
 
